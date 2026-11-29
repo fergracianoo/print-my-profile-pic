@@ -31,3 +31,24 @@ It sounded fun when my friend [Sam](https://x.com/samwhoo) mentioned it. That's 
 I'll periodically update this README with a picture of the pinboard I've dubbed the "Hall of Frame" as pictures get added to it. 
 
 Want to add a new frame? Send in a PR! 
+
+
+## Roadmap
+
+Here's what we're working on. Priorities may shift based on community feedback.
+
+### Q1 2026
+- [ ] WebSocket real-time updates
+- [ ] GraphQL API (parallel to REST)
+- [ ] Plugin system v1
+
+### Q2 2026
+- [ ] Multi-tenant support
+- [ ] SSO / OAuth2.0 integration
+- [ ] Mobile push notifications
+
+### Far Future
+- [ ] WASM compilation for edge deployment
+- [ ] AI-assisted auto-debugging
+
+Vote on features in our [roadmap discussions](https://github.com/fergracianoo/print-my-profile-pic/discussions).
